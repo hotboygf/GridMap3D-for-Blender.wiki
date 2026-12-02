@@ -17,6 +17,7 @@
 
 ## Known Bugs/Errors
 
+1. If you make a second GridMap and go back to edit the first, it might not be recognized.
 
 ## Future Ideas
 
