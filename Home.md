@@ -6,25 +6,21 @@
 
 * Base 3D grid map assembly from a Collection of meshes.
 * Vertex group assignment on placement.
+* * _Bug on first cell placement fixed._
 * Toggle block/replace overwrites.
 * Each face is given a cell_key String layer identifier.
+* * Useful if you want to integrate your own operators into the project.
 * Materials from pieces transfer to grid map.
 * Add tags to pieces for filtering.
-* Click & drag to place/delete.
-* Sets floor grid to cell size.
+* * Tags are attached to the piece library, not the gridmap, so different gridmaps using the same piece collection will have the same tags automatically.
+* Click & drag to place/delete/select.
+* ~Sets floor grid to cell size.~ _Removed._
+* * Still working on a way to visualize without changing the native grid or adding too much bloat.
+* Cell selection tool for easy mesh manipulation.
 
 
-## Known Bugs/Errors
-
-1. If you make a second GridMap and go back to edit the first, it might not be recognized.
-2. You may get an error that the 'bmesh verts' were deleted upon your _first_ attempt to place a piece with a vertex group assignment. Switching to Object -> back to Edit mode and trying again seems to resolve the issue.
-
-
-## In the Pipeline
-
-* Proper grid visualization that changes with Z level.
-* Change replace/block with replace/block/off.
 
 _Future ideas/experimental:_
 * Custom workspace
 * Map piece generator
+* Automatic tags based on fuzzy name search
